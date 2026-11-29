@@ -74,6 +74,7 @@
 | [0973-k-closest-points-to-origin](https://github.com/manish-3d/dsa-grind/tree/master/0973-k-closest-points-to-origin) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/manish-3d/dsa-grind/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0992-subarrays-with-k-different-integers](https://github.com/manish-3d/dsa-grind/tree/master/0992-subarrays-with-k-different-integers) |
+| [0994-rotting-oranges](https://github.com/manish-3d/dsa-grind/tree/master/0994-rotting-oranges) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/manish-3d/dsa-grind/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1109-corporate-flight-bookings](https://github.com/manish-3d/dsa-grind/tree/master/1109-corporate-flight-bookings) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/manish-3d/dsa-grind/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
@@ -482,6 +483,7 @@
 | [0542-01-matrix](https://github.com/manish-3d/dsa-grind/tree/master/0542-01-matrix) |
 | [0695-max-area-of-island](https://github.com/manish-3d/dsa-grind/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/manish-3d/dsa-grind/tree/master/0733-flood-fill) |
+| [0994-rotting-oranges](https://github.com/manish-3d/dsa-grind/tree/master/0994-rotting-oranges) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -681,6 +683,7 @@
 | [0695-max-area-of-island](https://github.com/manish-3d/dsa-grind/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/manish-3d/dsa-grind/tree/master/0733-flood-fill) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/manish-3d/dsa-grind/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [0994-rotting-oranges](https://github.com/manish-3d/dsa-grind/tree/master/0994-rotting-oranges) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/manish-3d/dsa-grind/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 ## DP on Trees
 |  |

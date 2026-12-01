@@ -623,6 +623,7 @@
 | [0662-maximum-width-of-binary-tree](https://github.com/manish-3d/dsa-grind/tree/master/0662-maximum-width-of-binary-tree) |
 | [0695-max-area-of-island](https://github.com/manish-3d/dsa-grind/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/manish-3d/dsa-grind/tree/master/0733-flood-fill) |
+| [0785-is-graph-bipartite](https://github.com/manish-3d/dsa-grind/tree/master/0785-is-graph-bipartite) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/manish-3d/dsa-grind/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/manish-3d/dsa-grind/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/manish-3d/dsa-grind/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
@@ -684,6 +685,7 @@
 | [0662-maximum-width-of-binary-tree](https://github.com/manish-3d/dsa-grind/tree/master/0662-maximum-width-of-binary-tree) |
 | [0695-max-area-of-island](https://github.com/manish-3d/dsa-grind/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/manish-3d/dsa-grind/tree/master/0733-flood-fill) |
+| [0785-is-graph-bipartite](https://github.com/manish-3d/dsa-grind/tree/master/0785-is-graph-bipartite) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/manish-3d/dsa-grind/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0994-rotting-oranges](https://github.com/manish-3d/dsa-grind/tree/master/0994-rotting-oranges) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/manish-3d/dsa-grind/tree/master/1091-shortest-path-in-binary-matrix) |
@@ -740,9 +742,19 @@
 | [0200-number-of-islands](https://github.com/manish-3d/dsa-grind/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/manish-3d/dsa-grind/tree/master/0547-number-of-provinces) |
 | [0695-max-area-of-island](https://github.com/manish-3d/dsa-grind/tree/master/0695-max-area-of-island) |
+| [0785-is-graph-bipartite](https://github.com/manish-3d/dsa-grind/tree/master/0785-is-graph-bipartite) |
 ## Graph Theory
 |  |
 | ------- |
 | [0133-clone-graph](https://github.com/manish-3d/dsa-grind/tree/master/0133-clone-graph) |
 | [0547-number-of-provinces](https://github.com/manish-3d/dsa-grind/tree/master/0547-number-of-provinces) |
+| [0785-is-graph-bipartite](https://github.com/manish-3d/dsa-grind/tree/master/0785-is-graph-bipartite) |
+## Graph Coloring
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/manish-3d/dsa-grind/tree/master/0785-is-graph-bipartite) |
+## Bipartite Graph
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/manish-3d/dsa-grind/tree/master/0785-is-graph-bipartite) |
 <!---LeetCode Topics End-->

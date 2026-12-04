@@ -629,6 +629,7 @@
 | [0886-possible-bipartition](https://github.com/manish-3d/dsa-grind/tree/master/0886-possible-bipartition) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/manish-3d/dsa-grind/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/manish-3d/dsa-grind/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
+| [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/manish-3d/dsa-grind/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/manish-3d/dsa-grind/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [2476-closest-nodes-queries-in-a-binary-search-tree](https://github.com/manish-3d/dsa-grind/tree/master/2476-closest-nodes-queries-in-a-binary-search-tree) |
 ## Algorithm X
@@ -696,6 +697,7 @@
 | [0994-rotting-oranges](https://github.com/manish-3d/dsa-grind/tree/master/0994-rotting-oranges) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/manish-3d/dsa-grind/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/manish-3d/dsa-grind/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
+| [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/manish-3d/dsa-grind/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
 ## DP on Trees
 |  |
 | ------- |
@@ -760,6 +762,7 @@
 | [0785-is-graph-bipartite](https://github.com/manish-3d/dsa-grind/tree/master/0785-is-graph-bipartite) |
 | [0802-find-eventual-safe-states](https://github.com/manish-3d/dsa-grind/tree/master/0802-find-eventual-safe-states) |
 | [0886-possible-bipartition](https://github.com/manish-3d/dsa-grind/tree/master/0886-possible-bipartition) |
+| [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/manish-3d/dsa-grind/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
 ## Graph Coloring
 |  |
 | ------- |
@@ -774,6 +777,7 @@
 |  |
 | ------- |
 | [0802-find-eventual-safe-states](https://github.com/manish-3d/dsa-grind/tree/master/0802-find-eventual-safe-states) |
+| [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/manish-3d/dsa-grind/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
 ## Kosaraju's Algorithm
 |  |
 | ------- |
@@ -782,4 +786,8 @@
 |  |
 | ------- |
 | [0802-find-eventual-safe-states](https://github.com/manish-3d/dsa-grind/tree/master/0802-find-eventual-safe-states) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/manish-3d/dsa-grind/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
 <!---LeetCode Topics End-->

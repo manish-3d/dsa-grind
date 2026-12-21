@@ -94,6 +94,7 @@
 | [2476-closest-nodes-queries-in-a-binary-search-tree](https://github.com/manish-3d/dsa-grind/tree/master/2476-closest-nodes-queries-in-a-binary-search-tree) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/manish-3d/dsa-grind/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/manish-3d/dsa-grind/tree/master/3731-find-missing-elements) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/manish-3d/dsa-grind/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Hash Table
 |  |
 | ------- |
@@ -724,6 +725,7 @@
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/manish-3d/dsa-grind/tree/master/0204-count-primes) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/manish-3d/dsa-grind/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Number Theory
 |  |
 | ------- |
